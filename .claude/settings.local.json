@@ -1,0 +1,41 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip3 --version)",
+      "Bash(pip3 list:*)",
+      "WebSearch",
+      "Bash(pip install:*)",
+      "Bash(pip3 install:*)",
+      "Bash(python3 -m venv venv)",
+      "Bash(source venv/bin/activate)",
+      "Bash(python3 -c \"import flask; print\\(''flask'', flask.__version__\\)\")",
+      "Bash(python3 -c \"import requests; print\\(''requests'', requests.__version__\\)\")",
+      "Bash(python3 -c \"import openpyxl; print\\(''openpyxl'', openpyxl.__version__\\)\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://mirrors.aliyun.com/pypi/simple/flask/)",
+      "Read(//opt/homebrew/bin/**)",
+      "Bash(brew list:*)",
+      "Bash(python3.13 -m venv venv)",
+      "Bash(echo $HTTP_PROXY)",
+      "Bash(echo $HTTPS_PROXY)",
+      "Bash(echo $http_proxy)",
+      "Bash(echo $https_proxy)",
+      "Bash(echo $ALL_PROXY)",
+      "Bash(NO_PROXY=\"*\" no_proxy=\"*\" pip install --trusted-host mirrors.aliyun.com -i http://mirrors.aliyun.com/pypi/simple/ flask requests openpyxl)",
+      "Bash(timeout 3 python3 app.py)",
+      "WebFetch(domain:platform.moonshot.cn)",
+      "Bash(NO_PROXY=\"*\" pip install pyinstaller)",
+      "Bash(pyinstaller weibo_tool.spec --clean)",
+      "WebFetch(domain:open.bigmodel.cn)",
+      "Bash(python -c \"from config import LLM_PROVIDERS, LLM_DEFAULT_PROVIDER, LLM_BATCH_SIZE, LLM_CONCURRENCY; print\\(''config OK:'', LLM_PROVIDERS.keys\\(\\), LLM_DEFAULT_PROVIDER\\)\")",
+      "Bash(python -c \"from scraper.llm_classifier import llm_classify_batch; print\\(''llm_classifier OK''\\)\")",
+      "Bash(python -c \"from exporter.excel import export_to_excel; print\\(''exporter OK''\\)\")",
+      "Bash(python -c \"from app import app; print\\(''app OK''\\)\")",
+      "WebFetch(domain:help.aliyun.com)",
+      "Bash(python -c \"from app import app; from config import LLM_PROVIDERS; print\\(''Providers:'', list\\(LLM_PROVIDERS.keys\\(\\)\\)\\); print\\(''All OK''\\)\")",
+      "Bash(source /Users/guangzhi/Desktop/weibo/venv/bin/activate)",
+      "Bash(pip show:*)",
+      "Bash(pyinstaller --clean weibo_tool.spec)",
+      "Bash(python:*)"
+    ]
+  }
+}
